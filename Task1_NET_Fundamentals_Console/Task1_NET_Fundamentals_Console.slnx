@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GreetingLogic/GreetingLogic.csproj" />
+  <Project Path="Task1_NET_Fundamentals_Console/Task1_NET_Fundamentals_Console.csproj" />
+</Solution>
