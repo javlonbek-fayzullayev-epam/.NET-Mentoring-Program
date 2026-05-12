@@ -94,7 +94,8 @@ namespace Task1.Tests
             };
             var productToFind = 42;
 
-            int index = Utilities.IndexOf(products, product => product.Equals(productToFind));
+            int index = Utilities.IndexOf(products, 
+                product => product.Equals(productToFind));
 
             Assert.That(index, Is.EqualTo(-1));
         }
